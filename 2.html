@@ -1,0 +1,1506 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>暖冬守护·2025家用取暖设备选购指南</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #FF6B35;
+            --secondary-color: #F7F7F7;
+            --accent-color: #E74C3C;
+            --dark-color: #333333;
+            --light-color: #FFFFFF;
+            --gray-color: #6C757D;
+            --light-gray: #E9ECEF;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Microsoft YaHei', sans-serif;
+        }
+        
+        body {
+            background-color: #f9f9f9;
+            color: var(--dark-color);
+            line-height: 1.6;
+        }
+        
+        /* 顶部导航 */
+        header {
+            background-color: var(--light-color);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .top-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 5%;
+            border-bottom: 1px solid var(--light-gray);
+        }
+        
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+        
+        .logo span {
+            color: var(--accent-color);
+        }
+        
+        .search-bar {
+            flex: 1;
+            max-width: 500px;
+            margin: 0 20px;
+            position: relative;
+        }
+        
+        .search-bar input {
+            width: 100%;
+            padding: 10px 15px;
+            border: 1px solid var(--light-gray);
+            border-radius: 20px;
+            font-size: 14px;
+        }
+        
+        .search-bar i {
+            position: absolute;
+            right: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--gray-color);
+        }
+        
+        .user-actions a {
+            margin-left: 15px;
+            color: var(--dark-color);
+            text-decoration: none;
+            cursor: pointer;
+        }
+        
+        .user-actions a:hover {
+            color: var(--primary-color);
+        }
+        
+        /* 主导航 */
+        .main-nav {
+            display: flex;
+            justify-content: center;
+            padding: 10px 0;
+            background-color: var(--light-color);
+        }
+        
+        .main-nav a {
+            padding: 10px 20px;
+            text-decoration: none;
+            color: var(--dark-color);
+            font-weight: 500;
+            position: relative;
+            cursor: pointer;
+        }
+        
+        .main-nav a:hover, .main-nav a.active {
+            color: var(--primary-color);
+        }
+        
+        .main-nav a.active::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 20px;
+            right: 20px;
+            height: 3px;
+            background-color: var(--primary-color);
+        }
+        
+        /* 专题头部 */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1570196917325-c5a98b4c9a0f?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80');
+            background-size: cover;
+            background-position: center;
+            color: var(--light-color);
+            text-align: center;
+            padding: 80px 20px;
+            margin-bottom: 40px;
+        }
+        
+        .hero h1 {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+        
+        .hero p {
+            font-size: 18px;
+            max-width: 700px;
+            margin: 0 auto 25px;
+        }
+        
+        .hero-btn {
+            display: inline-block;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s;
+        }
+        
+        .hero-btn:hover {
+            background-color: #e55a2b;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        
+        /* 主要内容区 */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .content-wrapper {
+            display: flex;
+            gap: 30px;
+            margin-bottom: 50px;
+        }
+        
+        .main-content {
+            flex: 3;
+        }
+        
+        .sidebar {
+            flex: 1;
+        }
+        
+        .section-title {
+            font-size: 24px;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid var(--primary-color);
+            color: var(--dark-color);
+        }
+        
+        /* 选购指南 */
+        .guide-tabs {
+            display: flex;
+            background-color: var(--light-color);
+            border-radius: 8px 8px 0 0;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+        
+        .guide-tab {
+            flex: 1;
+            text-align: center;
+            padding: 15px;
+            cursor: pointer;
+            transition: all 0.3s;
+            border-bottom: 3px solid transparent;
+        }
+        
+        .guide-tab.active {
+            background-color: var(--light-color);
+            border-bottom: 3px solid var(--primary-color);
+            font-weight: bold;
+            color: var(--primary-color);
+        }
+        
+        .guide-tab:hover {
+            background-color: var(--light-gray);
+        }
+        
+        .guide-content {
+            background-color: var(--light-color);
+            padding: 25px;
+            border-radius: 0 0 8px 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            margin-bottom: 30px;
+        }
+        
+        .guide-item {
+            display: none;
+        }
+        
+        .guide-item.active {
+            display: block;
+        }
+        
+        .guide-item h3 {
+            margin-bottom: 15px;
+            color: var(--primary-color);
+        }
+        
+        .guide-item p {
+            margin-bottom: 15px;
+        }
+        
+        /* 产品测评 */
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+        
+        .product-card {
+            background-color: var(--light-color);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+            transition: all 0.3s;
+        }
+        
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+        }
+        
+        .product-img {
+            height: 200px;
+            background-color: var(--light-gray);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--gray-color);
+            position: relative;
+        }
+        
+        .product-tag {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            background-color: var(--accent-color);
+            color: white;
+            padding: 5px 10px;
+            border-radius: 4px;
+            font-size: 12px;
+        }
+        
+        .product-info {
+            padding: 15px;
+        }
+        
+        .product-title {
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            height: 40px;
+            overflow: hidden;
+        }
+        
+        .product-price {
+            color: var(--accent-color);
+            font-size: 18px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        .product-original-price {
+            color: var(--gray-color);
+            text-decoration: line-through;
+            font-size: 14px;
+            margin-left: 8px;
+        }
+        
+        .product-rating {
+            color: #FFC107;
+            margin-bottom: 10px;
+        }
+        
+        .product-actions {
+            display: flex;
+            justify-content: space-between;
+        }
+        
+        .btn {
+            padding: 8px 15px;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: all 0.3s;
+        }
+        
+        .btn-primary {
+            background-color: var(--primary-color);
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            background-color: #e55a2b;
+        }
+        
+        .btn-outline {
+            background-color: transparent;
+            border: 1px solid var(--primary-color);
+            color: var(--primary-color);
+        }
+        
+        .btn-outline:hover {
+            background-color: var(--primary-color);
+            color: white;
+        }
+        
+        /* 用户评价 */
+        .user-reviews {
+            background-color: var(--light-color);
+            border-radius: 8px;
+            padding: 25px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            margin-bottom: 30px;
+        }
+        
+        .review-card {
+            display: flex;
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid var(--light-gray);
+        }
+        
+        .review-card:last-child {
+            margin-bottom: 0;
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+        
+        .review-avatar {
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background-color: var(--light-gray);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            color: var(--gray-color);
+        }
+        
+        .review-content {
+            flex: 1;
+        }
+        
+        .review-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+        }
+        
+        .review-user {
+            font-weight: bold;
+        }
+        
+        .review-date {
+            color: var(--gray-color);
+            font-size: 14px;
+        }
+        
+        .review-text {
+            margin-bottom: 10px;
+        }
+        
+        /* 福利社 */
+        .promo-section {
+            background-color: var(--light-color);
+            border-radius: 8px;
+            padding: 25px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+            margin-bottom: 30px;
+        }
+        
+        .promo-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        
+        .promo-card {
+            background-color: var(--light-gray);
+            border-radius: 8px;
+            padding: 20px;
+            text-align: center;
+            transition: all 0.3s;
+        }
+        
+        .promo-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .promo-icon {
+            font-size: 40px;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+        
+        .promo-title {
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+        
+        /* 底部 */
+        footer {
+            background-color: var(--dark-color);
+            color: var(--light-color);
+            padding: 50px 0 20px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+        
+        .footer-column h3 {
+            font-size: 18px;
+            margin-bottom: 20px;
+            color: var(--light-color);
+        }
+        
+        .footer-column ul {
+            list-style: none;
+        }
+        
+        .footer-column ul li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-column ul li a {
+            color: #BBBBBB;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-column ul li a:hover {
+            color: var(--primary-color);
+        }
+        
+        .footer-bottom {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid #444;
+            color: #BBBBBB;
+            font-size: 14px;
+        }
+        
+        /* 响应式设计 */
+        @media (max-width: 992px) {
+            .content-wrapper {
+                flex-direction: column;
+            }
+            
+            .main-content, .sidebar {
+                flex: 1;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .top-bar {
+                flex-wrap: wrap;
+            }
+            
+            .search-bar {
+                order: 3;
+                max-width: 100%;
+                margin: 15px 0 0;
+            }
+            
+            .main-nav {
+                overflow-x: auto;
+                white-space: nowrap;
+                justify-content: flex-start;
+            }
+            
+            .products-grid {
+                grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            }
+        }
+        
+        /* 动画效果 */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .animate-fade {
+            animation: fadeIn 0.5s ease-out;
+        }
+        
+        /* 在线客服 */
+        .online-service {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: var(--primary-color);
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.2);
+            cursor: pointer;
+            z-index: 100;
+            transition: all 0.3s;
+        }
+        
+        .online-service:hover {
+            transform: scale(1.1);
+        }
+        
+        /* 新增：导航按钮样式 */
+        .nav-section {
+            margin-bottom: 50px;
+            padding-top: 20px;
+        }
+        
+        .nav-section:target {
+            animation: highlight 2s ease;
+        }
+        
+        @keyframes highlight {
+            0% { background-color: rgba(255, 107, 53, 0.1); }
+            100% { background-color: transparent; }
+        }
+        
+        /* 新增：模态框样式 */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.5);
+            z-index: 2000;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .modal-content {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            width: 90%;
+            max-width: 400px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.2);
+        }
+        
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+        }
+        
+        .modal-title {
+            font-size: 20px;
+            font-weight: bold;
+            color: var(--dark-color);
+        }
+        
+        .close-btn {
+            background: none;
+            border: none;
+            font-size: 24px;
+            cursor: pointer;
+            color: var(--gray-color);
+        }
+        
+        .form-group {
+            margin-bottom: 15px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 500;
+        }
+        
+        .form-group input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid var(--light-gray);
+            border-radius: 4px;
+        }
+        
+        .form-actions {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 20px;
+        }
+        
+        /* 购物车样式 */
+        .cart-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: 100%;
+            max-width: 400px;
+            height: 100%;
+            background-color: white;
+            box-shadow: -5px 0 15px rgba(0,0,0,0.1);
+            z-index: 2000;
+            overflow-y: auto;
+        }
+        
+        .cart-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            border-bottom: 1px solid var(--light-gray);
+        }
+        
+        .cart-title {
+            font-size: 18px;
+            font-weight: bold;
+        }
+        
+        .cart-close {
+            background: none;
+            border: none;
+            font-size: 20px;
+            cursor: pointer;
+        }
+        
+        .cart-items {
+            padding: 20px;
+        }
+        
+        .cart-item {
+            display: flex;
+            margin-bottom: 15px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid var(--light-gray);
+        }
+        
+        .cart-item-img {
+            width: 80px;
+            height: 80px;
+            background-color: var(--light-gray);
+            border-radius: 4px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+        }
+        
+        .cart-item-info {
+            flex: 1;
+        }
+        
+        .cart-item-title {
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        
+        .cart-item-price {
+            color: var(--accent-color);
+            font-weight: bold;
+        }
+        
+        .cart-footer {
+            padding: 20px;
+            border-top: 1px solid var(--light-gray);
+        }
+        
+        .cart-total {
+            display: flex;
+            justify-content: space-between;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        
+        .checkout-btn {
+            width: 100%;
+            padding: 12px;
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            border-radius: 4px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        
+        .empty-cart {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--gray-color);
+        }
+        
+        /* 收藏列表样式 */
+        .wishlist-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            right: 0;
+            width: 100%;
+            max-width: 400px;
+            height: 100%;
+            background-color: white;
+            box-shadow: -5px 0 15px rgba(0,0,0,0.1);
+            z-index: 2000;
+            overflow-y: auto;
+        }
+    </style>
+</head>
+<body>
+    <!-- 顶部导航 -->
+    <header>
+        <div class="top-bar">
+            <div class="logo">家电<span>优选</span></div>
+            <div class="search-bar">
+                <input type="text" placeholder="搜索取暖设备...">
+                <i class="fas fa-search"></i>
+            </div>
+            <div class="user-actions">
+                <a id="login-link"><i class="fas fa-user"></i> 登录/注册</a>
+                <a id="cart-link"><i class="fas fa-shopping-cart"></i> 购物车</a>
+                <a id="wishlist-link"><i class="fas fa-heart"></i> 收藏</a>
+            </div>
+        </div>
+        
+        <nav class="main-nav">
+            <a href="#guide" class="active">选购指南</a>
+            <a href="#reviews">用户评价</a>
+            <a href="#promotions">福利社</a>
+            <a href="#products">产品测评</a>
+            <a href="#after-sales">售后保障</a>
+        </nav>
+    </header>
+
+    <!-- 专题头部 -->
+    <section class="hero">
+        <h1>暖冬守护·2025家用取暖设备选购指南</h1>
+        <p>10分钟读懂取暖设备，精准选对不踩坑</p>
+        <a href="#guide" class="hero-btn">立即查看选购指南</a>
+    </section>
+
+    <!-- 主要内容区 -->
+    <div class="container">
+        <div class="content-wrapper">
+            <!-- 左侧主内容区 -->
+            <div class="main-content">
+                <!-- 选购指南 -->
+                <section id="guide" class="nav-section animate-fade">
+                    <h2 class="section-title">取暖设备选购指南</h2>
+                    <div class="guide-tabs">
+                        <div class="guide-tab active" data-tab="beginner">新手入门</div>
+                        <div class="guide-tab" data-tab="advanced">进阶技巧</div>
+                        <div class="guide-tab" data-tab="avoid">避坑指南</div>
+                    </div>
+                    <div class="guide-content">
+                        <div class="guide-item active" id="beginner">
+                            <h3>根据使用场景选择取暖设备</h3>
+                            <p>不同房间面积和用途适合不同类型的取暖设备：</p>
+                            <ul>
+                                <li><strong>10㎡以下小空间</strong>（如出租屋、书房）：推荐小型暖风机，即开即热，便携省电</li>
+                                <li><strong>10-20㎡卧室/书房</strong>：推荐踢脚线取暖器，升温均匀，静音舒适</li>
+                                <li><strong>20-30㎡客厅</strong>：推荐电热油汀，保温效果好，适合长时间使用</li>
+                                <li><strong>浴室</strong>：选择IPX4防水等级的专用浴室取暖器，安全可靠</li>
+                            </ul>
+                            <div style="margin-top: 20px; text-align: center;">
+                                <button class="btn btn-primary" id="scene-test">开始场景匹配测试</button>
+                            </div>
+                        </div>
+                        <div class="guide-item" id="advanced">
+                            <h3>功率与电费计算</h3>
+                            <p>取暖设备的功率直接关系到取暖效果和电费支出：</p>
+                            <p>计算公式：每小时耗电量(度) = 功率(W) ÷ 1000</p>
+                            <p>例如：1500W设备每小时耗电1.5度，按0.56元/度计算，每晚使用8小时仅需6.72元</p>
+                            <p><strong>摆放技巧：</strong></p>
+                            <ul>
+                                <li>放置在通风良好处，避免靠近窗帘等易燃物品</li>
+                                <li>浴室取暖器需选IPX4防水等级，避免靠近水源</li>
+                                <li>踢脚线取暖器靠墙放置效果更佳</li>
+                            </ul>
+                        </div>
+                        <div class="guide-item" id="avoid">
+                            <h3>选购避坑指南</h3>
+                            <p><strong>低价劣质取暖器的3个特征：</strong></p>
+                            <ul>
+                                <li>无3C认证标志</li>
+                                <li>机身无防烫设计</li>
+                                <li>电源线过细（低于0.75mm²）</li>
+                            </ul>
+                            <p><strong>宣传噱头鉴别方法：</strong></p>
+                            <ul>
+                                <li>"速热"需看开机后5分钟升温幅度，而非单纯口号</li>
+                                <li>"节能"需了解实际功率和能效等级</li>
+                                <li>"静音"需查看噪音分贝实测数据</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 产品测评 -->
+                <section id="products" class="nav-section animate-fade">
+                    <h2 class="section-title">爆款取暖设备测评</h2>
+                    <div class="products-grid">
+                        <!-- 产品1 -->
+                        <div class="product-card">
+                            <div class="product-img">
+                                <div class="product-tag">热销</div>
+                                <img src="111.png"alt="美的石墨烯踢脚线取暖器" style="max-width: 400px; max-height: 200px;">
+                            </div>
+                            <div class="product-info">
+                                <div class="product-title">美的石墨烯踢脚线取暖器家用节能省电静音</div >
+                                <div class="product-price">¥599 <span class="product-original-price">¥799</span></div>
+                                <div class="product-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                    <span style="color: var(--gray-color); font-size: 14px; margin-left: 5px;">4.5</span>
+                                </div>
+                                <div class="product-actions">
+                                    <button class="btn btn-primary buy-btn" data-id="1" data-name="美的石墨烯踢脚线取暖器" data-price="599">立即购买</button>
+                                    <button class="btn btn-outline wishlist-btn" data-id="1" data-name="美的石墨烯踢脚线取暖器" data-price="599">加入收藏</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- 产品2 -->
+                        <div class="product-card">
+                            <div class="product-img">
+                                <div class="product-tag">新品</div>
+                             <img src="222.jpg"alt="格力暖风机家用小型办公室桌面取暖器" style="max-width: 400px; max-height: 200px;">   
+                            </div>
+                            <div class="product-info">
+                                <div class="product-title">格力暖风机家用小型办公室桌面取暖器</div>
+                                <div class="product-price">¥299 <span class="product-original-price">¥399</span></div>
+                                <div class="product-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="far fa-star"></i>
+                                    <span style="color: var(--gray-color); font-size: 14px; margin-left: 5px;">4.0</span>
+                                </div>
+                                <div class="product-actions">
+                                    <button class="btn btn-primary buy-btn" data-id="2" data-name="格力暖风机家用小型办公室桌面取暖器" data-price="299">立即购买</button>
+                                    <button class="btn btn-outline wishlist-btn" data-id="2" data-name="格力暖风机家用小型办公室桌面取暖器" data-price="299">加入收藏</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- 产品3 -->
+                        <div class="product-card">
+                            <div class="product-img">
+                             <div class="product-tag">限量</div>
+                              <img src="333.jpg"alt="艾美特电热油汀13片家用节能取暖器" style="max-width: 400px; max-height: 200px;">
+                            </div>
+                            <div class="product-info">
+                                <div class="product-title">艾美特电热油汀13片家用节能取暖器</div>
+                                <div class="product-price">¥459 <span class="product-original-price">¥599</span></div>
+                                <div class="product-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <span style="color: var(--gray-color); font-size: 14px; margin-left: 5px;">5.0</span>
+                                </div>
+                                <div class="product-actions">
+                                    <button class="btn btn-primary buy-btn" data-id="3" data-name="艾美特电热油汀13片家用节能取暖器" data-price="459">立即购买</button>
+                                    <button class="btn btn-outline wishlist-btn" data-id="3" data-name="艾美特电热油汀13片家用节能取暖器" data-price="459">加入收藏</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- 产品4 -->
+                        <div class="product-card">
+                            <div class="product-img">
+                                <div class="product-tag">限时</div>
+                                <img src="444.jpg"alt="先锋浴室取暖器防水IPX3家用暖风机" style="max-width: 400px; max-height: 200px;">
+                            </div>
+                            <div class="product-info">
+                                <div class="product-title">先锋浴室取暖器防水IPX3家用暖风机</div>
+                                <div class="product-price">¥349 <span class="product-original-price">¥449</span></div>
+                                <div class="product-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                    <span style="color: var(--gray-color); font-size: 14px; margin-left: 5px;">4.5</span>
+                                </div>
+                                <div class="product-actions">
+                                    <button class="btn btn-primary buy-btn" data-id="4" data-name="先锋浴室取暖器防水IPX4家用暖风机" data-price="349">立即购买</button>
+                                    <button class="btn btn-outline wishlist-btn" data-id="4" data-name="先锋浴室取暖器防水IPX4家用暖风机" data-price="349">加入收藏</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- 福利社 -->
+                <section id="promotions" class="nav-section animate-fade">
+                    <h2 class="section-title">冬季取暖福利社</h2>
+                    <div class="promo-section">
+                        <div class="promo-cards">
+                            <div class="promo-card">
+                                <div class="promo-icon">
+                                    <i class="fas fa-clock"></i>
+                                </div>
+                                 <img src="555.jpg"alt="双十二返场满300减50" style="max-width: 300px; max-height: 300px;">
+                                <div class="promo-title">限时优惠</div>
+                                <p>双十二返场满300减50</p>
+                                <p>活动时间：11月10日-11月15日</p>
+                                <button class="btn btn-primary" style="margin-top: 15px;">立即参与</button>
+                            </div>
+                            
+                            <div class="promo-card">
+                                <div class="promo-icon">
+                                    <i class="fas fa-sync-alt"></i>
+                                </div>
+                                <img src="666.jpg"alt="以旧换新" style="max-width: 300px; max-height: 300px;">
+                                <div class="promo-title">以旧换新</div>
+                                <p>旧取暖设备折价50-200元</p>
+                                <p>无论品牌、好坏均可参与</p>
+                                <button class="btn btn-primary" style="margin-top: 15px;">立即预约</button>
+                            </div>
+                            
+                            <div class="promo-card">
+                                <div class="promo-icon">
+                                   <img src="777.jpg"alt="赠品活动" style="max-width: 300px; max-height: 300px;">
+                                </div>
+                                <div class="promo-title">赠品活动</div>
+                                <p>购买指定款送取暖配件</p>
+                                <p>赠品数量有限，先到先得</p>
+                                <button class="btn btn-primary" style="margin-top: 15px;">查看详情</button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- 右侧边栏 -->
+            <div class="sidebar">
+                <!-- 用户评价 -->
+                <section id="reviews" class="nav-section animate-fade">
+                    <h2 class="section-title">用户真实体验</h2>
+                    <div class="user-reviews">
+                        <div class="review-card">
+                            <div class="review-avatar">
+                                <i class="fas fa-user fa-2x"></i>
+                            </div>
+                            <div class="review-content">
+                                <div class="review-header">
+                                    <div class="review-user">北京租房党</div>
+                                    <div class="review-date">2024-11-05</div>
+                                </div>
+                                <div class="review-text">
+                                    买了小型暖风机，每晚电费5元搞定冬季取暖，非常适合我们这种租房人群！
+                                </div>
+                                <div class="product-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="review-card">
+                            <div class="review-avatar">
+                                <i class="fas fa-user fa-2x"></i>
+                            </div>
+                            <div class="review-content">
+                                <div class="review-header">
+                                    <div class="review-user">宝妈小张</div>
+                                    <div class="review-date">2024-11-03</div>
+                                </div>
+                                <div class="review-text">
+                                    选了踢脚线取暖器，孩子触碰机身不烫手，安全性很高，放心使用！
+                                </div>
+                                <div class="product-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star-half-alt"></i>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="review-card">
+                            <div class="review-avatar">
+                                <i class="fas fa-user fa-2x"></i>
+                            </div>
+                            <div class="review-content">
+                                <div class="review-header">
+                                    <div class="review-user">为父母选购</div>
+                                    <div class="review-date">2024-10-28</div>
+                                </div>
+                                <div class="review-text">
+                                    给老人买了恒温电热油汀，操作简单不费电，父母说这个冬天很温暖！
+                                </div>
+                                <div class="product-rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+                
+                <!-- 售后保障 -->
+                <section id="after-sales" class="nav-section animate-fade">
+                    <h2 class="section-title">售后保障</h2>
+                    <div class="promo-section">
+                        <div style="margin-bottom: 15px;">
+                            <i class="fas fa-shield-alt" style="color: var(--primary-color); margin-right: 10px;"></i>
+                            <strong>30天无理由退换</strong>
+                        </div>
+                        <div style="margin-bottom: 15px;">
+                            <i class="fas fa-tools" style="color: var(--primary-color); margin-right: 10px;"></i>
+                            <strong>2年免费质保</strong>
+                        </div>
+                        <div style="margin-bottom: 15px;">
+                            <i class="fas fa-headset" style="color: var(--primary-color); margin-right: 10px;"></i>
+                            <strong>7×24小时售后客服</strong>
+                        </div>
+                        <div style="margin-bottom: 15px;">
+                            <i class="fas fa-truck" style="color: var(--primary-color); margin-right: 10px;"></i>
+                            <strong>48小时内发货</strong>
+                        </div>
+                        <button class="btn btn-outline" style="width: 100%;">查看完整售后政策</button>
+                    </div>
+                </section>
+            </div>
+        </div>
+    </div>
+
+    <!-- 底部 -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>购物指南</h3>
+                    <ul>
+                        <li><a href="#">购物流程</a></li>
+                        <li><a href="#">会员介绍</a></li>
+                        <li><a href="#">常见问题</a></li>
+                        <li><a href="#">联系客服</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>配送方式</h3>
+                    <ul>
+                        <li><a href="#">上门自提</a></li>
+                        <li><a href="#">211限时达</a></li>
+                        <li><a href="#">配送服务查询</a></li>
+                        <li><a href="#">配送费收取标准</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>支付方式</h3>
+                    <ul>
+                        <li><a href="#">货到付款</a></li>
+                        <li><a href="#">在线支付</a></li>
+                        <li><a href="#">分期付款</a></li>
+                        <li><a href="#">公司转账</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>售后服务</h3>
+                    <ul>
+                        <li><a href="#">售后政策</a></li>
+                        <li><a href="#">价格保护</a></li>
+                        <li><a href="#">退款说明</a></li>
+                        <li><a href="#">返修/退换货</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 家电优选 版权所有 | 暖冬守护专题</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 在线客服 -->
+    <div class="online-service">
+        <i class="fas fa-comments fa-2x"></i>
+    </div>
+
+    <!-- 登录/注册模态框 -->
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title">登录/注册</h3>
+                <button class="close-btn" id="close-login">&times;</button>
+            </div>
+            <div class="form-group">
+                <label for="phone">手机号</label>
+                <input type="tel" id="phone" placeholder="请输入手机号">
+            </div>
+            <div class="form-group">
+                <label for="code">验证码</label>
+                <div style="display: flex; gap: 10px;">
+                    <input type="text" id="code" placeholder="请输入验证码" style="flex: 1;">
+                    <button class="btn btn-outline" style="white-space: nowrap;">获取验证码</button>
+                </div>
+            </div>
+            <div class="form-actions">
+                <button class="btn btn-outline" id="cancel-login">取消</button>
+                <button class="btn btn-primary" id="confirm-login">登录/注册</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 购物车模态框 -->
+    <div id="cart-modal" class="cart-modal">
+        <div class="cart-header">
+            <h3 class="cart-title">购物车</h3>
+            <button class="cart-close" id="close-cart">&times;</button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- 购物车商品将通过JS动态添加 -->
+            <div class="empty-cart">
+                <i class="fas fa-shopping-cart fa-3x" style="margin-bottom: 15px;"></i>
+                <p>购物车还是空的</p>
+                <p style="font-size: 14px; margin-top: 10px;">快去选购心仪的商品吧</p>
+            </div>
+        </div>
+        <div class="cart-footer" id="cart-footer" style="display: none;">
+            <div class="cart-total">
+                <span>合计:</span>
+                <span id="cart-total-price">¥0</span>
+            </div>
+            <button class="checkout-btn" id="checkout-btn">去结算</button>
+        </div>
+    </div>
+
+    <!-- 收藏列表模态框 -->
+    <div id="wishlist-modal" class="wishlist-modal">
+        <div class="cart-header">
+            <h3 class="cart-title">我的收藏</h3>
+            <button class="cart-close" id="close-wishlist">&times;</button>
+        </div>
+        <div class="cart-items" id="wishlist-items">
+            <!-- 收藏商品将通过JS动态添加 -->
+            <div class="empty-cart">
+                <i class="fas fa-heart fa-3x" style="margin-bottom: 15px;"></i>
+                <p>收藏夹还是空的</p>
+                <p style="font-size: 14px; margin-top: 10px;">快去收藏喜欢的商品吧</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 购物车和收藏数据
+        let cartItems = [];
+        let wishlistItems = [];
+
+        // 选购指南标签切换
+        document.querySelectorAll('.guide-tab').forEach(tab => {
+            tab.addEventListener('click', () => {
+                // 移除所有active类
+                document.querySelectorAll('.guide-tab').forEach(t => {
+                    t.classList.remove('active');
+                });
+                document.querySelectorAll('.guide-item').forEach(item => {
+                    item.classList.remove('active');
+                });
+                
+                // 添加active类到当前标签和对应内容
+                tab.classList.add('active');
+                const tabId = tab.getAttribute('data-tab');
+                document.getElementById(tabId).classList.add('active');
+            });
+        });
+        
+        // 产品卡片悬停效果
+        document.querySelectorAll('.product-card').forEach(card => {
+            card.addEventListener('mouseenter', () => {
+                card.style.transform = 'translateY(-5px)';
+                card.style.boxShadow = '0 5px 20px rgba(0,0,0,0.12)';
+            });
+            
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'translateY(0)';
+                card.style.boxShadow = '0 3px 15px rgba(0,0,0,0.08)';
+            });
+        });
+        
+        // 购买按钮点击事件
+        document.querySelectorAll('.buy-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const productId = this.getAttribute('data-id');
+                const productName = this.getAttribute('data-name');
+                const productPrice = parseInt(this.getAttribute('data-price'));
+                
+                // 检查是否已登录
+                const isLoggedIn = localStorage.getItem('isLoggedIn');
+                if (!isLoggedIn) {
+                    alert('请先登录后再购买');
+                    document.getElementById('login-modal').style.display = 'flex';
+                    return;
+                }
+                
+                // 添加到购物车
+                addToCart(productId, productName, productPrice);
+                alert('商品已添加到购物车！');
+            });
+        });
+        
+        // 收藏按钮点击事件
+        document.querySelectorAll('.wishlist-btn').forEach(btn => {
+            btn.addEventListener('click', function() {
+                const productId = this.getAttribute('data-id');
+                const productName = this.getAttribute('data-name');
+                const productPrice = parseInt(this.getAttribute('data-price'));
+                
+                // 检查是否已登录
+                const isLoggedIn = localStorage.getItem('isLoggedIn');
+                if (!isLoggedIn) {
+                    alert('请先登录后再收藏');
+                    document.getElementById('login-modal').style.display = 'flex';
+                    return;
+                }
+                
+                // 添加到收藏
+                addToWishlist(productId, productName, productPrice);
+                alert('商品已添加到收藏！');
+            });
+        });
+        
+        // 场景匹配测试
+        document.getElementById('scene-test').addEventListener('click', function() {
+            alert('场景匹配测试功能正在开发中，敬请期待！');
+        });
+        
+        // 在线客服点击事件
+        document.querySelector('.online-service').addEventListener('click', function() {
+            alert('欢迎咨询取暖设备选购问题，客服将尽快为您服务！');
+        });
+        
+        // 页面滚动动画
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('.animate-fade');
+            sections.forEach(section => {
+                const sectionTop = section.getBoundingClientRect().top;
+                const windowHeight = window.innerHeight;
+                
+                if(sectionTop < windowHeight * 0.85) {
+                    section.style.opacity = '1';
+                    section.style.transform = 'translateY(0)';
+                }
+            });
+        });
+        
+        // 导航按钮点击事件
+        document.querySelectorAll('.main-nav a').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                // 更新活动导航按钮
+                document.querySelectorAll('.main-nav a').forEach(a => {
+                    a.classList.remove('active');
+                });
+                this.classList.add('active');
+                
+                // 滚动到对应部分
+                const targetId = this.getAttribute('href').substring(1);
+                const targetElement = document.getElementById(targetId);
+                if(targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // 登录/注册模态框
+        document.getElementById('login-link').addEventListener('click', function() {
+            document.getElementById('login-modal').style.display = 'flex';
+        });
+        
+        document.getElementById('close-login').addEventListener('click', function() {
+            document.getElementById('login-modal').style.display = 'none';
+        });
+        
+        document.getElementById('cancel-login').addEventListener('click', function() {
+            document.getElementById('login-modal').style.display = 'none';
+        });
+        
+        document.getElementById('confirm-login').addEventListener('click', function() {
+            const phone = document.getElementById('phone').value;
+            const code = document.getElementById('code').value;
+            
+            if (!phone || !code) {
+                alert('请输入手机号和验证码');
+                return;
+            }
+            
+            // 模拟登录成功
+            localStorage.setItem('isLoggedIn', 'true');
+            localStorage.setItem('userPhone', phone);
+            alert('登录成功！');
+            document.getElementById('login-modal').style.display = 'none';
+        });
+        
+        // 购物车模态框
+        document.getElementById('cart-link').addEventListener('click', function() {
+            document.getElementById('cart-modal').style.display = 'block';
+            updateCartDisplay();
+        });
+        
+        document.getElementById('close-cart').addEventListener('click', function() {
+            document.getElementById('cart-modal').style.display = 'none';
+        });
+        
+        // 收藏模态框
+        document.getElementById('wishlist-link').addEventListener('click', function() {
+            document.getElementById('wishlist-modal').style.display = 'block';
+            updateWishlistDisplay();
+        });
+        
+        document.getElementById('close-wishlist').addEventListener('click', function() {
+            document.getElementById('wishlist-modal').style.display = 'none';
+        });
+        
+        // 添加商品到购物车
+        function addToCart(id, name, price) {
+            // 检查商品是否已在购物车中
+            const existingItem = cartItems.find(item => item.id === id);
+            if (existingItem) {
+                existingItem.quantity += 1;
+            } else {
+                cartItems.push({
+                    id: id,
+                    name: name,
+                    price: price,
+                    quantity: 1
+                });
+            }
+            
+            // 更新购物车显示
+            updateCartDisplay();
+        }
+        
+        // 添加商品到收藏
+        function addToWishlist(id, name, price) {
+            // 检查商品是否已在收藏中
+            const existingItem = wishlistItems.find(item => item.id === id);
+            if (!existingItem) {
+                wishlistItems.push({
+                    id: id,
+                    name: name,
+                    price: price
+                });
+            }
+            
+            // 更新收藏显示
+            updateWishlistDisplay();
+        }
+        
+        // 更新购物车显示
+        function updateCartDisplay() {
+            const cartItemsContainer = document.getElementById('cart-items');
+            const cartFooter = document.getElementById('cart-footer');
+            const cartTotalPrice = document.getElementById('cart-total-price');
+            
+            if (cartItems.length === 0) {
+                cartItemsContainer.innerHTML = `
+                    <div class="empty-cart">
+                        <i class="fas fa-shopping-cart fa-3x" style="margin-bottom: 15px;"></i>
+                        <p>购物车还是空的</p>
+                        <p style="font-size: 14px; margin-top: 10px;">快去选购心仪的商品吧</p>
+                    </div>
+                `;
+                cartFooter.style.display = 'none';
+                return;
+            }
+            
+            let totalPrice = 0;
+            let cartHTML = '';
+            
+            cartItems.forEach(item => {
+                totalPrice += item.price * item.quantity;
+                cartHTML += `
+                    <div class="cart-item">
+                        <div class="cart-item-img">
+                            <i class="fas fa-fire fa-2x"></i>
+                        </div>
+                        <div class="cart-item-info">
+                            <div class="cart-item-title">${item.name}</div>
+                            <div class="cart-item-price">¥${item.price} × ${item.quantity}</div>
+                        </div>
+                    </div>
+                `;
+            });
+            
+            cartItemsContainer.innerHTML = cartHTML;
+            cartTotalPrice.textContent = `¥${totalPrice}`;
+            cartFooter.style.display = 'block';
+        }
+        
+        // 更新收藏显示
+        function updateWishlistDisplay() {
+            const wishlistItemsContainer = document.getElementById('wishlist-items');
+            
+            if (wishlistItems.length === 0) {
+                wishlistItemsContainer.innerHTML = `
+                    <div class="empty-cart">
+                        <i class="fas fa-heart fa-3x" style="margin-bottom: 15px;"></i>
+                        <p>收藏夹还是空的</p>
+                        <p style="font-size: 14px; margin-top: 10px;">快去收藏喜欢的商品吧</p>
+                    </div>
+                `;
+                return;
+            }
+            
+            let wishlistHTML = '';
+            
+            wishlistItems.forEach(item => {
+                wishlistHTML += `
+                    <div class="cart-item">
+                        <div class="cart-item-img">
+                            <i class="fas fa-fire fa-2x"></i>
+                        </div>
+                        <div class="cart-item-info">
+                            <div class="cart-item-title">${item.name}</div>
+                            <div class="cart-item-price">¥${item.price}</div>
+                        </div>
+                    </div>
+                `;
+            });
+            
+            wishlistItemsContainer.innerHTML = wishlistHTML;
+        }
+        
+        // 结算按钮
+        document.getElementById('checkout-btn').addEventListener('click', function() {
+            if (cartItems.length === 0) {
+                alert('购物车为空，无法结算');
+                return;
+            }
+            
+            alert('结算功能正在开发中，敬请期待！');
+        });
+        
+        // 初始化页面滚动效果
+        window.dispatchEvent(new Event('scroll'));
+    </script>
+</body>
+</html>
